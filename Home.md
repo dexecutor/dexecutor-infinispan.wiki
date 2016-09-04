@@ -15,6 +15,8 @@ To distribute the execution of tasks using infinispan, to change the execution e
 
 #### Step 4: Use that Distributed Executor Service to construct Distributed execution engine.
 
+Following code shows the example in action
+
 ```java
 @Test
 public void testDistrutedExecutorService() {
