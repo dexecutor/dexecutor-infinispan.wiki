@@ -1,5 +1,5 @@
 
-To distribute the execution of tasks using infinispan, to change the execution engine to InfinispanExecutionEngine, to do that follow this steps
+To distribute the execution of tasks using infinispan, change the execution engine to InfinispanExecutionEngine, to do that follow this steps
 
 #### Step 1: Add dexecutor-infinispan dependency
 ```xml
@@ -15,7 +15,7 @@ To distribute the execution of tasks using infinispan, to change the execution e
 
 #### Step 4: Use that Distributed Executor Service to construct Distributed execution engine.
 
-Following code shows the example in action
+Here is the full code
 
 ```java
 @Test
@@ -30,7 +30,7 @@ public void testDistrutedExecutorService() {
 		DefaultDependentTasksExecutor<Integer, Integer> dexecutor = newTaskExecutor(distributedExecutorService);
 
 		buildGraph(dexecutor);
-		printGraph(dexecutor);
+		
 		dexecutor.execute(ExecutionBehavior.RETRY_ONCE_TERMINATING);
 		System.out.println("*** Done ***");
 	} finally {
@@ -61,12 +61,6 @@ private void buildGraph(DefaultDependentTasksExecutor<Integer, Integer> dexecuto
 	dexecutor.addDependency(13, 4);
 	dexecutor.addDependency(13, 14);
 	dexecutor.addIndependent(11);
-}
-
-private void printGraph(DefaultDependentTasksExecutor<Integer, Integer> dexecutor) {
-	StringWriter writer = new StringWriter();
-	dexecutor.print(writer);
-	System.out.println(writer);
 }
 
 private DefaultCacheManager buildCacheManager() {
