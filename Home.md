@@ -15,5 +15,5 @@ To distribute the execution of tasks using infinispan, change the execution engi
 
 #### Step 4: Use that Distributed Executor Service to construct Distributed execution engine.
 
-Refer this [example](https://github.com/dexecutor/dexecutor-infinispan/blob/master/src/test/java/com/github/dexecutor/infinispan/Node.java)for more detail
+Refer this [example](https://github.com/dexecutor/dexecutor-infinispan/blob/master/src/test/java/com/github/dexecutor/infinispan/Node.java) for more detail
 
