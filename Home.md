@@ -6,7 +6,7 @@ To distribute the execution of tasks using infinispan, change the execution engi
   <dependency>
 	<groupId>com.github.dexecutor</groupId>
 	<artifactId>dexecutor-infinispan</artifactId>
-	<version>0.0.1</version>
+	<version>LATEST_RELEASE</version>
   </dependency>
 ```
 #### Step 2: Build the cache manager
