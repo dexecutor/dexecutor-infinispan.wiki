@@ -17,3 +17,5 @@ To distribute the execution of tasks using infinispan, change the execution engi
 
 Refer this [example](https://github.com/dexecutor/dexecutor-infinispan/blob/master/src/test/java/com/github/dexecutor/infinispan/Node.java) for more detail
 
+Refer this [http://stackoverflow.com/questions/39332737/infinispan-distributed-task-execution/](Stackoverflow thread) for more insight
+
