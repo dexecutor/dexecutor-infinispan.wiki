@@ -22,3 +22,5 @@ Refer this [example](https://github.com/dexecutor/dexecutor-infinispan/blob/mast
 
 Refer this [Stackoverflow thread](http://stackoverflow.com/questions/39332737/infinispan-distributed-task-execution/) for more insight
 
+Refer this [blog](https://reachmnadeem.wordpress.com/2016/09/10/multi-node-distributed-execution-using-infinispan-and-dexecutor/) for more detail
+
